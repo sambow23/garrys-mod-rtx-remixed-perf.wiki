@@ -1,12 +1,11 @@
 ### Vanilla
-- Map decals do not render
-- 2D Skybox has noticable seams and parallax effects.
+- Most map decals do not render
+- 2D Skybox has noticable seams.
 - 3D skybox does not work at all currently
-- Displacement blending is buggy sometimes
+- Displacement blending is buggy on some maps
 - Non-custom rendered entities will cull unless `Entity Anti-Culling` is enabled
-- Some render targets do not appear or behave strangely (investigating)
 - NPC Eyes do not render as the fixed function rendering fallback no longer exists (investigating)
-- Some maps are rasterized and also have vertex explosions.
+- Some maps have vertex explosions.
 - Skinned meshes have unstable hashes
 - Mesh hashes will not match any other source games, including the [main project](https://github.com/Xenthio/garrys-mod-rtx-remixed), therefore hl2rtx mesh replacements will not work
 
