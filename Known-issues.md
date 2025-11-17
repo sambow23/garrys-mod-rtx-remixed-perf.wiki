@@ -2,7 +2,6 @@
 - Most map decals do not render
 - 2D Skybox has noticable seams.
 - 3D skybox does not work at all currently
-- Displacement blending is buggy on some maps
 - Non-custom rendered entities will cull unless `Entity Anti-Culling` is enabled
 - NPC Eyes do not render as the fixed function rendering fallback no longer exists (investigating)
 - Some maps have vertex explosions.
